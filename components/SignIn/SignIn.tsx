@@ -225,7 +225,7 @@ const SignIn = () => {
 						<p className="text-sm text-gray-500 mb-6">
 							You are now logged in. Enjoy exploring!
 						</p>
-
+{/* /////////////////////////////// */}
 						{/* Close Button */}
 						<button
 							onClick={() => setShowSuccessModal(false)}
